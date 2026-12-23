@@ -1,0 +1,1 @@
+var e={manifest:null,atlas:[],tree:null,phase:`intro`,seen:new Set,opened:new Set,read:new Set,treeMs:0,angle:0,cordDropped:!1,giftsUnlocked:!1,endingDone:!1,lbOpen:!1,treeBusy:!1};export{e as t};
